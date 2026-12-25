@@ -1,0 +1,20 @@
+{
+  "name": "LAL LIFE - د ژوند ملګری",
+  "short_name": "LAL LIFE",
+  "description": "د ورځني ژوند خدمات په یوه ځای کې",
+  "lang": "ps",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0c0e",
+  "theme_color": "#101010",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
